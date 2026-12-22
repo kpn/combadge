@@ -2607,15 +2607,15 @@ files = [
 
 [[package]]
 name = "zeep"
-version = "4.3.3"
+version = "5.0.0"
 description = "A Python SOAP client"
 optional = true
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 markers = "extra == \"zeep\""
 files = [
-    {file = "zeep-4.3.3-py3-none-any.whl", hash = "sha256:5adfae35582848819f8bb97b6ea9f1a34a2d4851a539f830e14dbab09961dd18"},
-    {file = "zeep-4.3.3.tar.gz", hash = "sha256:99d5059f92f721020998695fd9c85289ccb03ec5a2398ad49c6dbe43f19cfb94"},
+    {file = "zeep-5.0.0-py3-none-any.whl", hash = "sha256:a4999880b11e9efb45dd4446bbd4252a49dfcbdee77c238d02ecde214c8cd979"},
+    {file = "zeep-5.0.0.tar.gz", hash = "sha256:d8b0a97861dd59b1dc31c58b82a500b07a584e82f7668d5955d995f2527bc5b3"},
 ]
 
 [package.dependencies]
@@ -2642,4 +2642,4 @@ zeep = ["zeep"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12.0,<4.0.0"
-content-hash = "737b877aa72b233b7d00de5c9028d8f4bd6aecd1f6282cd0fda83900be674d4b"
+content-hash = "61a47aab6b5687a38122b0dd2dfc09a933a5c1b2fa83e9ea57811272a30ee8b3"
